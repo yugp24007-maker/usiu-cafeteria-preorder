@@ -93,10 +93,4 @@ These are demo accounts for testing only. Change the passwords before using the 
 - Deleting a menu item or user that already appears in orders archives or switches it off instead of erasing it, so past orders stay correct.
 - The program needs MySQL running. If it shows a "database problem" message, check XAMPP and the JDBC library.
 
-## Screenshots
 
-_Add screenshots here (login, menu, cart, kitchen queue, admin reports)._
-
-## License
-
-Created for coursework at USIU-Africa. [Add a license if you plan to share it publicly.]
