@@ -1,0 +1,20 @@
+# NetBeans / Ant build output
+build/
+dist/
+nbproject/private/
+nbproject/build-impl.xml
+nbproject/genfiles.properties
+nbproject/nbproject/
+
+# Java
+*.class
+*.jar
+*.log
+hs_err_pid*
+
+# IDE and OS files
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db
